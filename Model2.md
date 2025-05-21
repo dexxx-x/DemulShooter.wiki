@@ -1,0 +1,80 @@
+Troubleshooter2 is supporting 1.0 version of the emulator.   
+I decided to support on my side the latest build available, which is 1.1a.  
+Both `EMULATOR.EXE` and `emulator_multicpu.exe` are compatible with DemuShooter.  
+You don't have to change anything about your controls in Model2 settings.  
+
+### Usage :
+
+1. Download and unzip latest version ([http://nebula.emulatronia.com/downloadgw.php?get=m2emulator.zip](http://nebula.emulatronia.com/downloadgw.php?get=m2emulator.zip))
+
+2. Edit the file `EMULATOR.INI` to make sure that RawInput is disabled :  
+`UseRawInput=0`  
+
+3. Genuine emulator crosshairs are not working anymore, so change :  
+`DrawCross=1`  
+to:  
+`DrawCross=0`  
+
+4. If you want to use crosshairs, just install custom crosshairs with LUA scripts (see [Configuration wiki page](./Configuration#m2emulator-))  
+
+5. Run DemulShooter for model2 and the wanted rom. For example :  
+`DemulShooter.exe -target=model2 -rom=bel`
+
+6. Run corresponding Model2 and start a game (or use command line to run Model2 with the game directly)
+
+7. The first time you run a game, go to SERVICE/TEST menu and perform guns calibration.
+
+### Controls :
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Model2 Controls</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>ROM</b></td>
+    <td align="center"><b>LEFT CLIK</b></td>
+    <td align="center"><b>MIDDLE CLICK</b></td>
+    <td align="center"><b>RIGHT CLICK</b></td>
+  </tr>  
+  <tr>
+    <td>bel</td>
+    <td align="center">Trigger</td>
+    <td align="center">Grenade</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>gunblade</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>
+  <tr>
+    <td>hotd</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>rchase2</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>vcop</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+  <tr>
+    <td>vcop2</td>
+    <td align="center">Trigger</td>
+    <td align="center">/</td>
+    <td align="center">Reload</td>
+  </tr>  
+</table>
+
+### Misc. Notes :
+
+* Everygame is based on LeftCLick = Fire, RightClick = Reload. Except for Behind Enemy Lines for which secondary click is a grenade : I made it launch by a MiddleClick, so that it can be used aiming at a target on-screen (as right-click usually is firing out of screen borders)
+* Rail Chase 2 aiming is.....weird. So you may have some offset between your aiming and the cursor position.
